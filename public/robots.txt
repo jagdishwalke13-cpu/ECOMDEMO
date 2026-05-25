@@ -1,0 +1,17 @@
+# Aria Premium Handloom robots.txt
+User-agent: *
+Allow: /
+Allow: /shop
+Allow: /sale
+Allow: /about
+Allow: /contact
+Allow: /faq
+Allow: /size-guide
+
+Disallow: /checkout
+Disallow: /account
+Disallow: /cart
+Disallow: /login
+Disallow: /auth
+
+Sitemap: https://aria-artisanal.in/sitemap.xml

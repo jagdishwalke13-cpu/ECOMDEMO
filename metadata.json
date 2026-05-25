@@ -1,0 +1,6 @@
+{
+  "name": "ARIA",
+  "description": "ARIA - Dress Your Every Story. An elegant e-commerce experience for Indian women.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
